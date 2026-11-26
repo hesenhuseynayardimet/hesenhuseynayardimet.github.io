@@ -13,6 +13,7 @@ const I18N = {
     "cta.story":         "Hekayəni oxu",
     "cta.cards":         "Kartlara bax",
     "cta.whatsapp":      "WhatsApp ilə əlaqə",
+    "wa.bubble":         "Ailə ilə əlaqə saxla",
     "cta.docs":          "Sənədlərə bax",
 
     "story.title":       "Hekayələri",
@@ -53,6 +54,7 @@ const I18N = {
     "cta.story":         "Hikayeyi oku",
     "cta.cards":         "Kartlara bak",
     "cta.whatsapp":      "WhatsApp ile iletişim",
+    "wa.bubble":         "Aileyle iletişime geç",
     "cta.docs":          "Belgelere bak",
 
     "story.title":       "Hikayeleri",
@@ -93,6 +95,7 @@ const I18N = {
     "cta.story":         "Читать историю",
     "cta.cards":         "Посмотреть карты",
     "cta.whatsapp":      "Написать в WhatsApp",
+    "wa.bubble":         "Связаться с семьёй",
     "cta.docs":          "Посмотреть документы",
 
     "story.title":       "Их история",
@@ -133,6 +136,7 @@ const I18N = {
     "cta.story":         "Read their story",
     "cta.cards":         "View cards",
     "cta.whatsapp":      "Contact on WhatsApp",
+    "wa.bubble":         "Contact the family",
     "cta.docs":          "View documents",
 
     "story.title":       "Their Story",
@@ -382,8 +386,9 @@ function initCopyButtons() {
 }
 
 // ---------- STICKY DONATE BAR ----------
-// Button scrolls to the donation section; the bar itself appears only after
-// the hero is scrolled out of view, and hides while the donate section shows.
+// Button scrolls to the donation section; it is visible from the first screen
+// and hides only while the donate section shows (as does the WhatsApp bubble,
+// so neither covers the cards).
 function initCardsFab() {
   const fab = document.getElementById("cardsFab");
   const bar = document.getElementById("donateBar");
@@ -395,24 +400,16 @@ function initCardsFab() {
     target.scrollIntoView({ behavior: "smooth", block: "center" });
   });
 
-  const hero = document.getElementById("hero");
   const donate = document.getElementById("donate");
-  let heroVisible = true;
-  let donateVisible = false;
+  if (!donate) {
+    bar.classList.add("visible");
+    return;
+  }
 
-  const update = () =>
-    bar.classList.toggle("visible", !heroVisible && !donateVisible);
-
-  const obs = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (e.target === hero) heroVisible = e.isIntersecting;
-      if (e.target === donate) donateVisible = e.isIntersecting;
-    });
-    update();
-  }, { threshold: 0.15 });
-
-  if (hero) obs.observe(hero);
-  if (donate) obs.observe(donate);
+  new IntersectionObserver(([entry]) => {
+    bar.classList.toggle("visible", !entry.isIntersecting);
+    document.body.classList.toggle("cards-in-view", entry.isIntersecting);
+  }, { threshold: 0.15 }).observe(donate);
 }
 
 // ---------- INIT ----------
