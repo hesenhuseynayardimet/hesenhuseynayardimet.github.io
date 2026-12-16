@@ -6,22 +6,33 @@
 // ---------- TRANSLATIONS ----------
 const I18N = {
   az: {
-    "hero.title":        "İki balaca ürəyin döyünməsi sizin dəstəyinizdən asılıdır",
+    "hero.title":        "İki oğlumun ürəyi xəstədir, tək bacarmıram. Bir ana kimi xahiş edirəm: yaşamalarına kömək olun",
+    "hero.sign":         "Uşaqların anası",
+    "hero.photoTag":     "Həsən və Hüseyn nənələri ilə",
     "hero.names":        "Həsən və Hüseyn Cəfərov",
+    "hero.holder":       "Kart sahibi",
+    "hero.holderRole":   "nənələri",
     "hero.badge":        "Təcili yardım kampaniyası",
     "cta.donate":        "Yardım et",
     "cta.story":         "Hekayəni oxu",
     "cta.cards":         "Kartlara bax",
+    "cta.top":           "Yuxarı qalx",
     "cta.whatsapp":      "WhatsApp ilə əlaqə",
     "wa.bubble":         "Ailə ilə əlaqə saxla",
     "cta.docs":          "Sənədlərə bax",
 
     "story.title":       "Hekayələri",
-    "story.body":        "Əkiz qardaşlar Həsən və Hüseyn ağır ürək qüsuru ilə mübarizə aparırlar. Onların ürəyində dəlik var və ciddi ürək ritm pozğunluğu (paroksizm) aşkarlanıb. Həkimlər bildirir ki, ürəyin fəaliyyətini qorumaq üçün təcili olaraq ürəyə xüsusi aparat yerləşdirilməlidir. Əks halda ürək hər an fəaliyyətini dayandıra bilər. Təəssüf ki, bu əməliyyatın Azərbaycanda mümkün müalicəsi yoxdur. Həkimlərin tövsiyəsi ilə uşaqların İsraildə əməliyyat olunması planlaşdırılır.",
+    "story.quote": "Aparat yerləşdirilməsə, ürək hər an fəaliyyətini dayandıra bilər.",
+    "story.h1": "Diaqnoz",
+    "story.p1": "Əkiz qardaşlar Həsən və Hüseyn ağır ürək qüsuru ilə mübarizə aparırlar. Onların ürəyində dəlik var və ciddi ürək ritm pozğunluğu (paroksizm) aşkarlanıb.",
+    "story.h2": "Təhlükə nədir",
+    "story.p2": "Həkimlər bildirir ki, ürəyin fəaliyyətini qorumaq üçün təcili olaraq ürəyə xüsusi aparat yerləşdirilməlidir.",
+    "story.h3": "Nə lazımdır",
+    "story.p3": "Təəssüf ki, bu əməliyyatın Azərbaycanda mümkün müalicəsi yoxdur. Həkimlərin tövsiyəsi ilə uşaqların İsraildə əməliyyat olunması planlaşdırılır.",
 
     "condition.title":   "Tibbi Vəziyyət",
-    "condition.hasan":   "Anadangəlmə ürək qüsuru — ürəkdə dəlik. <span class=\"medical\">(tibbi: VSD ~9 mm, PFO, aberran bant)</span>",
-    "condition.huseyn":  "Anadangəlmə ürək qüsuru — ürəkdə dəlik. <span class=\"medical\">(tibbi: VSD ~9 mm, PFO, aberran bant)</span>",
+    "condition.hasan":   "Anadangəlmə ürək qüsuru: ürəkdə dəlik. <span class=\"medical\">(tibbi: VSD ~9 mm, PFO, aberran bant)</span>",
+    "condition.huseyn":  "Anadangəlmə ürək qüsuru: ürəkdə dəlik. <span class=\"medical\">(tibbi: VSD ~9 mm, PFO, aberran bant)</span>",
 
     "gallery.title":     "Həsən-Hüseynin gözündən",
 
@@ -47,22 +58,33 @@ const I18N = {
   },
 
   tr: {
-    "hero.title":        "İki küçük yüreğin atışı sizin desteğinize bağlı",
+    "hero.title":        "İki oğlumun kalbi hasta, tek başıma yapamıyorum. Bir anne olarak rica ediyorum: yaşamaları için yardım edin",
+    "hero.sign":         "Çocukların annesi",
+    "hero.photoTag":     "Hasan ve Hüseyn nineleriyle",
     "hero.names":        "Həsən ve Hüseyn Cəfərov",
+    "hero.holder":       "Kart sahibi",
+    "hero.holderRole":   "nineleri",
     "hero.badge":        "Acil yardım kampanyası",
     "cta.donate":        "Yardım et",
     "cta.story":         "Hikayeyi oku",
     "cta.cards":         "Kartlara bak",
+    "cta.top":           "Yukarı çık",
     "cta.whatsapp":      "WhatsApp ile iletişim",
     "wa.bubble":         "Aileyle iletişime geç",
     "cta.docs":          "Belgelere bak",
 
     "story.title":       "Hikayeleri",
-    "story.body":        "İkiz kardeşler Həsən ve Hüseyn ağır kalp kusuru ile mücadele ediyorlar. Kalplerinde delik var ve ciddi kalp ritim bozukluğu (paroksizm) tespit edildi. Doktorlar belirtiyor ki, kalbin işlevini korumak için acilen kalbe özel bir cihaz yerleştirilmelidir. Aksi takdirde kalp her an çalışmayı durdurabilir. Maalesef bu ameliyatın Azerbaycan'da mümkün tedavisi yoktur. Doktorların tavsiyesi üzerine çocukların İsrail'de ameliyat olmaları planlanıyor.",
+    "story.quote": "Cihaz yerleştirilmezse kalp her an çalışmayı durdurabilir.",
+    "story.h1": "Teşhis",
+    "story.p1": "İkiz kardeşler Həsən ve Hüseyn ağır kalp kusuru ile mücadele ediyorlar. Kalplerinde delik var ve ciddi kalp ritim bozukluğu (paroksizm) tespit edildi.",
+    "story.h2": "Tehlike nedir",
+    "story.p2": "Doktorlar belirtiyor ki, kalbin işlevini korumak için acilen kalbe özel bir cihaz yerleştirilmelidir.",
+    "story.h3": "Ne gerekiyor",
+    "story.p3": "Maalesef bu ameliyatın Azerbaycan'da mümkün tedavisi yoktur. Doktorların tavsiyesi üzerine çocukların İsrail'de ameliyat olmaları planlanıyor.",
 
     "condition.title":   "Tıbbi Durum",
-    "condition.hasan":   "Doğuştan kalp kusuru — kalpte delik. <span class=\"medical\">(tıbbi: VSD ~9 mm, PFO, aberran bant)</span>",
-    "condition.huseyn":  "Doğuştan kalp kusuru — kalpte delik. <span class=\"medical\">(tıbbi: VSD ~9 mm, PFO, aberran bant)</span>",
+    "condition.hasan":   "Doğuştan kalp kusuru: kalpte delik. <span class=\"medical\">(tıbbi: VSD ~9 mm, PFO, aberran bant)</span>",
+    "condition.huseyn":  "Doğuştan kalp kusuru: kalpte delik. <span class=\"medical\">(tıbbi: VSD ~9 mm, PFO, aberran bant)</span>",
 
     "gallery.title":     "Həsən ve Hüseyn'in gözünden",
 
@@ -88,22 +110,33 @@ const I18N = {
   },
 
   ru: {
-    "hero.title":        "Биение двух маленьких сердец зависит от вашей поддержки",
+    "hero.title":        "У обоих моих сыновей больное сердце, одной мне не справиться. Как мать прошу: помогите им жить",
+    "hero.sign":         "Мама мальчиков",
+    "hero.photoTag":     "Хасан и Хусейн с бабушкой",
     "hero.names":        "Хасан и Хусейн Джафаровы",
+    "hero.holder":       "Владелец карты",
+    "hero.holderRole":   "бабушка",
     "hero.badge":        "Срочная кампания помощи",
     "cta.donate":        "Помочь",
     "cta.story":         "Читать историю",
     "cta.cards":         "Посмотреть карты",
+    "cta.top":           "Наверх",
     "cta.whatsapp":      "Написать в WhatsApp",
     "wa.bubble":         "Связаться с семьёй",
     "cta.docs":          "Посмотреть документы",
 
     "story.title":       "Их история",
-    "story.body":        "Братья-близнецы Хасан и Хусейн борются с тяжёлым пороком сердца. У них в сердце имеется отверстие, и выявлено серьёзное нарушение сердечного ритма (пароксизм). Врачи сообщают, что для сохранения работы сердца необходимо срочно установить специальный аппарат. В противном случае сердце может остановиться в любой момент. К сожалению, данная операция недоступна в Азербайджане. По рекомендации врачей планируется проведение операции в Израиле.",
+    "story.quote": "Без установки аппарата сердце может остановиться в любой момент.",
+    "story.h1": "Диагноз",
+    "story.p1": "Братья-близнецы Хасан и Хусейн борются с тяжёлым пороком сердца. У них в сердце имеется отверстие, и выявлено серьёзное нарушение сердечного ритма (пароксизм).",
+    "story.h2": "В чём опасность",
+    "story.p2": "Врачи сообщают, что для сохранения работы сердца необходимо срочно установить специальный аппарат.",
+    "story.h3": "Что нужно",
+    "story.p3": "К сожалению, данная операция недоступна в Азербайджане. По рекомендации врачей планируется проведение операции в Израиле.",
 
     "condition.title":   "Медицинское состояние",
-    "condition.hasan":   "Врождённый порок сердца — отверстие в сердце. <span class=\"medical\">(медицинский: ДМЖП ~9 мм, ООО, аберрантный пучок)</span>",
-    "condition.huseyn":  "Врождённый порок сердца — отверстие в сердце. <span class=\"medical\">(медицинский: ДМЖП ~9 мм, ООО, аберрантный пучок)</span>",
+    "condition.hasan":   "Врождённый порок сердца: отверстие в сердце. <span class=\"medical\">(медицинский: ДМЖП ~9 мм, ООО, аберрантный пучок)</span>",
+    "condition.huseyn":  "Врождённый порок сердца: отверстие в сердце. <span class=\"medical\">(медицинский: ДМЖП ~9 мм, ООО, аберрантный пучок)</span>",
 
     "gallery.title":     "Глазами Хасана и Хусейна",
 
@@ -129,22 +162,33 @@ const I18N = {
   },
 
   en: {
-    "hero.title":        "The beating of two little hearts depends on your support",
+    "hero.title":        "Both my sons have sick hearts, and I cannot do this alone. As a mother, I ask you: help them live",
+    "hero.sign":         "The boys’ mother",
+    "hero.photoTag":     "Hasan and Huseyn with their grandmother",
     "hero.names":        "Hasan and Huseyn Jafarov",
+    "hero.holder":       "Cardholder",
+    "hero.holderRole":   "grandmother",
     "hero.badge":        "Urgent fundraising campaign",
     "cta.donate":        "Donate",
     "cta.story":         "Read their story",
     "cta.cards":         "View cards",
+    "cta.top":           "Back to top",
     "cta.whatsapp":      "Contact on WhatsApp",
     "wa.bubble":         "Contact the family",
     "cta.docs":          "View documents",
 
     "story.title":       "Their Story",
-    "story.body":        "Twin brothers Hasan and Huseyn are battling a severe heart defect. They have a hole in their hearts, and a serious heart rhythm disorder (paroxysm) has been detected. Doctors say that a special device must urgently be implanted in the heart to preserve its function. Otherwise, the heart could stop at any moment. Unfortunately, this surgery is not available in Azerbaijan. On the doctors' recommendation, the surgery is planned to be carried out in Israel.",
+    "story.quote": "Without the device, the heart could stop at any moment.",
+    "story.h1": "Diagnosis",
+    "story.p1": "Twin brothers Hasan and Huseyn are battling a severe heart defect. They have a hole in their hearts, and a serious heart rhythm disorder (paroxysm) has been detected.",
+    "story.h2": "The danger",
+    "story.p2": "Doctors say that a special device must urgently be implanted in the heart to preserve its function.",
+    "story.h3": "What is needed",
+    "story.p3": "Unfortunately, this surgery is not available in Azerbaijan. On the doctors' recommendation, the surgery is planned to be carried out in Israel.",
 
     "condition.title":   "Medical Condition",
-    "condition.hasan":   "Congenital heart defect — a hole in the heart. <span class=\"medical\">(medical: VSD ~9 mm, PFO, aberrant band)</span>",
-    "condition.huseyn":  "Congenital heart defect — a hole in the heart. <span class=\"medical\">(medical: VSD ~9 mm, PFO, aberrant band)</span>",
+    "condition.hasan":   "Congenital heart defect: a hole in the heart. <span class=\"medical\">(medical: VSD ~9 mm, PFO, aberrant band)</span>",
+    "condition.huseyn":  "Congenital heart defect: a hole in the heart. <span class=\"medical\">(medical: VSD ~9 mm, PFO, aberrant band)</span>",
 
     "gallery.title":     "Through Həsən & Hüseyn's eyes",
 
@@ -251,7 +295,7 @@ function buildGallery() {
     const div = document.createElement("div");
     div.className = "gallery-item";
     div.style.setProperty("--tilt", `${TILTS[idx % TILTS.length]}deg`);
-    div.innerHTML = `<img src="${src}" alt="Həsən və Hüseyn — foto ${idx + 1}" loading="lazy" />`;
+    div.innerHTML = `<img src="${src}" alt="Həsən və Hüseyn, foto ${idx + 1}" loading="lazy" />`;
     makeOpenable(div, () => openLightbox(PHOTOS, idx));
     grid.appendChild(div);
   });
@@ -387,7 +431,7 @@ function initCopyButtons() {
 
 // ---------- STICKY DONATE BAR ----------
 // Button scrolls to the donation section; it is visible from the first screen
-// and hides only while the donate section shows (as does the WhatsApp bubble,
+// and hides only while the card list shows (as does the WhatsApp bubble,
 // so neither covers the cards).
 function initCardsFab() {
   const fab = document.getElementById("cardsFab");
@@ -412,6 +456,56 @@ function initCardsFab() {
   }, { threshold: 0.15 }).observe(donate);
 }
 
+// ---------- SCROLL HINT ----------
+// Once per visit: the page slides down a little and back, to show there is more below.
+// Skipped if the visitor already touched the page or prefers reduced motion.
+function initScrollNudge() {
+  if (location.hash || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let touched = false;
+  const stop = () => { touched = true; };
+  ["pointerdown", "wheel", "touchstart", "keydown"].forEach((type) =>
+    window.addEventListener(type, stop, { once: true, passive: true }));
+  setTimeout(() => {
+    if (touched || window.scrollY > 10 || document.hidden) return;
+    // frame by frame: some phone browsers ignore native smooth scrolling
+    const t0 = performance.now();
+    const step = (now) => {
+      if (touched) return;
+      const k = Math.min((now - t0) / 1400, 1);
+      window.scrollTo({ top: Math.sin(k * Math.PI) * 140, behavior: "instant" });
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }, 2500);
+}
+
+// ---------- BACK TO TOP ----------
+// Appears once the reader is more than one screen down
+function initToTop() {
+  const btn = document.getElementById("toTop");
+  if (!btn) return;
+  // --p (0..1) fills the ring around the button as the page nears its end
+  const update = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    btn.style.setProperty("--p", max > 0 ? Math.min(1, window.scrollY / max) : 0);
+    btn.classList.toggle("visible", window.scrollY > window.innerHeight);
+  };
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+  btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+}
+
+// ---------- HERO TITLE ON TWO LINES ----------
+// Shrinks the headline until it fits two lines, whatever the width or language
+function fitTitle() {
+  const title = document.querySelector(".hero-title");
+  if (!title) return;
+  title.style.fontSize = "";
+  let size = parseFloat(getComputedStyle(title).fontSize);
+  const tooTall = () => title.offsetHeight > parseFloat(getComputedStyle(title).lineHeight) * 2 + 2;
+  while (size > 11 && tooTall()) title.style.fontSize = (size -= 0.5) + "px";
+}
+
 // ---------- INIT ----------
 // The only entrance motion is the hero headline, handled in CSS.
 document.addEventListener("DOMContentLoaded", () => {
@@ -419,6 +513,12 @@ document.addEventListener("DOMContentLoaded", () => {
   buildDocs();
   initLangSwitcher();
   initLightbox();
+  initToTop();
+  initScrollNudge();
+  fitTitle();
+  document.fonts.ready.then(fitTitle);
+  window.addEventListener("resize", fitTitle);
+  document.querySelectorAll(".lang-btn").forEach((b) => b.addEventListener("click", fitTitle));
   initCopyButtons();
   initCardsFab();
   applyLang(getStoredLang());
